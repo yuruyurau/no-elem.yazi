@@ -2,6 +2,8 @@
 
 A [Yazi](https://github.com/sxyazi/yazi) plugin to dynamically toggle UI elements (header and status bar) on and off, or hide them by default on startup.
 
+<img width="1920" height="1080" alt="no-elem" src="https://github.com/user-attachments/assets/3971cb11-b2aa-4f91-827f-83353c6ea22e" />
+
 ## Requirements
 
 - Yazi >= 26.9.1
